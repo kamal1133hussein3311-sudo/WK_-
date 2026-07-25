@@ -1,0 +1,50 @@
+.hero {
+    color: rgb(180, 31, 136);
+    text-align: center;
+    background-color: blanchedalmond;
+}
+.hero:hover {
+    color: rgb(50, 105, 47);
+}
+#NAME{
+    border-radius: 9px ;
+    background-color: rgb(247, 242, 242);
+}
+#EMAIL{
+    border-radius: 9px;
+    background-color:rgb(247, 242, 242) ;
+}
+#PASSWORD{
+    border-radius: 9px;
+      background-color:rgb(247, 242, 242) ;
+}
+.button{
+    font-size: large;
+    border: none;
+    border-radius: 19%;
+    background-color: rgb(125, 184, 168);
+    padding: 10px;
+    margin: 10px;
+}
+.button:hover{
+    color: aliceblue;
+    background-color: blue;
+    padding: 11px;
+}
+#home img {
+    width: 80% ;
+}
+#car img{
+    width: 80%;
+}
+#market img{
+    width: 80%;
+
+}
+p{
+    color: rgb(94, 26, 26);
+    background-color: rgb(233, 233, 233);
+}
+p:hover{
+    color: rgb(59, 112, 37);
+}
